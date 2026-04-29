@@ -1,0 +1,24 @@
+{
+  "name": "zync-backend",
+  "version": "1.0.0",
+  "description": "Zync backend — GitHub-like VCS SaaS",
+  "type": "module",
+  "main": "src/app.js",
+  "scripts": {
+    "dev": "nodemon --experimental-specifier-resolution=node src/app.js",
+    "start": "node src/app.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.5.0",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.14.1",
+    "zod": "^3.24.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}

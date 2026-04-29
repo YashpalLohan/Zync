@@ -1,0 +1,12 @@
+{
+  "name": "zync",
+  "version": "1.0.0",
+  "description": "Zync — GitHub-like Version Control SaaS",
+  "scripts": {
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm run dev",
+    "dev": "start \"Backend\" cmd /k \"cd backend && npm run dev\" && start \"Frontend\" cmd /k \"cd frontend && npm run dev\"",
+    "db:init": "psql -U %PG_USER% -d %PG_DATABASE% -f backend/schema.sql"
+  },
+  "private": true
+}
